@@ -1,33 +1,29 @@
 {
-  "timestamp": "2026-12-08T21:11:14.414Z",
+  "timestamp": "2026-12-18T15:38:23.295Z",
   "version": "1.4",
-  "totalLists": 11,
+  "totalLists": 12,
   "totalShoppingLists": 5,
   "totalTravelLists": 4,
-  "totalCalendarEvents": 256,
+  "totalCalendarEvents": 257,
   "totalNotes": 13,
   "data": [
     {
       "id": "list_1754021783742_yqcjmnzso",
       "title": "Montreal",
       "entries": [
-        "Check BMW X3 deadline (Nov)  30,000 KM",
         "Check water tank 10 year deadline"
       ],
       "created_at": "2025-08-01T04:16:24.539271+00:00",
-      "updated_at": "2026-09-04T02:03:09.964518+00:00",
+      "updated_at": "2026-12-13T01:29:47.344488+00:00",
       "list_order": 5,
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
       "id": "list_1754021787118_xhdakjiaf",
       "title": "Cali",
-      "entries": [
-        "Stop car registration DMV",
-        "Close banks / stocks (Later)"
-      ],
+      "entries": [],
       "created_at": "2025-08-01T04:16:27.975707+00:00",
-      "updated_at": "2026-04-27T02:55:23.230964+00:00",
+      "updated_at": "2026-12-13T01:29:59.569244+00:00",
       "list_order": 4,
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
@@ -134,6 +130,18 @@
       "created_at": "2026-01-05T16:03:49.09699+00:00",
       "updated_at": "2026-04-27T02:52:57.007101+00:00",
       "list_order": 8,
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "list_1797125316327_bl31rudgm",
+      "title": "Warranties",
+      "entries": [
+        "Bestbuy camera (2 yrs?) check email",
+        "Leons LG Dryer (7-9 yrs as of Dec 2026) check email Mars forward"
+      ],
+      "created_at": "2026-12-13T01:28:35.996036+00:00",
+      "updated_at": "2026-12-13T01:29:38.794373+00:00",
+      "list_order": 9,
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     }
   ],
@@ -2170,17 +2178,6 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "79878637-e263-4823-a202-dbacd02252f0",
-      "title": "3pm morin",
-      "description": "[#4a90e2]",
-      "start_date": "2026-06-04T00:00:00+00:00",
-      "end_date": "2026-06-04T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-06-03T15:44:06.838+00:00",
-      "updated_at": "2026-06-03T15:44:07.492765+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
       "id": "7f87f834-7aef-4de1-ba99-bb67dff56d57",
       "title": "ordonnance - faxer - ramq - 514-864-9635 - (nom, ass mal, preciser que stomie est permanente, signer, et donner nom du medecin)",
       "description": "[#a6e24b]Poste: Regie de lássurance maladie du quebec\nService de l'aide financiere (Programme des personnes stomisees)\n425 Boul. De Maisonneuve Ouest #213\nMontreal, H3A3G5",
@@ -2189,6 +2186,17 @@
       "all_day": false,
       "created_at": "2026-03-02T19:34:52.044+00:00",
       "updated_at": "2026-06-03T16:25:50.280355+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "79878637-e263-4823-a202-dbacd02252f0",
+      "title": "3pm morin",
+      "description": "[#4a90e2]",
+      "start_date": "2026-06-04T00:00:00+00:00",
+      "end_date": "2026-06-04T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-06-03T15:44:06.838+00:00",
+      "updated_at": "2026-06-03T15:44:07.492765+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -2412,17 +2420,6 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "4b2e39ff-a20c-471c-8ab3-a7046a5cad8e",
-      "title": "Expedia 17$",
-      "description": "[#4a90e2]",
-      "start_date": "2026-08-07T00:00:00+00:00",
-      "end_date": "2026-08-07T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-08-06T23:02:54.121+00:00",
-      "updated_at": "2026-08-06T23:02:54.502163+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
       "id": "c774fd20-d7f0-485d-8d1a-a6dabb916a49",
       "title": "Grand Prix Armen",
       "description": "[#bb1700]",
@@ -2442,6 +2439,17 @@
       "all_day": false,
       "created_at": "2026-07-28T20:46:29.388+00:00",
       "updated_at": "2026-07-28T20:46:29.42406+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "4b2e39ff-a20c-471c-8ab3-a7046a5cad8e",
+      "title": "Expedia 17$",
+      "description": "[#4a90e2]",
+      "start_date": "2026-08-07T00:00:00+00:00",
+      "end_date": "2026-08-07T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-08-06T23:02:54.121+00:00",
+      "updated_at": "2026-08-06T23:02:54.502163+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -2500,17 +2508,6 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "b6921d96-f262-4881-bad7-4cfb89e50840",
-      "title": "Roof (morning)",
-      "description": "[#4a90e2]",
-      "start_date": "2026-08-19T00:00:00+00:00",
-      "end_date": "2026-08-19T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-08-18T19:08:08.583+00:00",
-      "updated_at": "2026-08-18T19:08:08.449078+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
       "id": "db212f30-0460-4817-a934-33dd2851d08d",
       "title": "Pest control (Morning)",
       "description": "[#4a90e2]",
@@ -2519,6 +2516,17 @@
       "all_day": false,
       "created_at": "2026-08-06T04:02:24.906+00:00",
       "updated_at": "2026-08-13T14:02:48.688635+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "b6921d96-f262-4881-bad7-4cfb89e50840",
+      "title": "Roof (morning)",
+      "description": "[#4a90e2]",
+      "start_date": "2026-08-19T00:00:00+00:00",
+      "end_date": "2026-08-19T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-08-18T19:08:08.583+00:00",
+      "updated_at": "2026-08-18T19:08:08.449078+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -2555,17 +2563,6 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "c25bf642-062a-41a2-8e19-ad981a72e5f2",
-      "title": "- Tylenol - bandage compression 1-2 days / she can call to start medical",
-      "description": "[#4a90e2]",
-      "start_date": "2026-08-26T00:00:00+00:00",
-      "end_date": "2026-08-26T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-08-26T13:53:38.857+00:00",
-      "updated_at": "2026-08-26T13:57:46.376649+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
       "id": "221c1d85-bf57-4714-821e-a3b8e4206197",
       "title": "9-12 Dr Chan (CALL)",
       "description": "[#c9e24b]",
@@ -2574,6 +2571,17 @@
       "all_day": false,
       "created_at": "2026-08-20T16:50:32.322+00:00",
       "updated_at": "2026-08-20T16:50:33.429678+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "c25bf642-062a-41a2-8e19-ad981a72e5f2",
+      "title": "- Tylenol - bandage compression 1-2 days / she can call to start medical",
+      "description": "[#4a90e2]",
+      "start_date": "2026-08-26T00:00:00+00:00",
+      "end_date": "2026-08-26T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-08-26T13:53:38.857+00:00",
+      "updated_at": "2026-08-26T13:57:46.376649+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -2643,17 +2651,6 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "4d591ce5-7594-4f99-a262-5274686e9c14",
-      "title": "VACAY",
-      "description": "[#e600a8]",
-      "start_date": "2026-09-06T00:00:00+00:00",
-      "end_date": "2026-09-19T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-08-31T16:14:06.254+00:00",
-      "updated_at": "2026-08-31T16:14:13.369117+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
       "id": "41f4a708-967c-4de7-a49f-d9f7472e1354",
       "title": "Electrician? Outside light / kitchen plugs",
       "description": "[#4a90e2]",
@@ -2687,6 +2684,17 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
+      "id": "4d591ce5-7594-4f99-a262-5274686e9c14",
+      "title": "VACAY",
+      "description": "[#e600a8]",
+      "start_date": "2026-09-06T00:00:00+00:00",
+      "end_date": "2026-09-19T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-08-31T16:14:06.254+00:00",
+      "updated_at": "2026-08-31T16:14:13.369117+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
       "id": "837d368e-a702-49be-892b-e9fab2092ae0",
       "title": "HOLIDAY",
       "description": "[#25ef28]",
@@ -2695,50 +2703,6 @@
       "all_day": false,
       "created_at": "2026-04-07T17:14:40.974+00:00",
       "updated_at": "2026-04-07T17:14:41.008605+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "40fb91f2-6a8c-4c3e-a43c-5f47fe325595",
-      "title": "Verify LinkedIn",
-      "description": "[#4a90e2]",
-      "start_date": "2026-09-13T00:00:00+00:00",
-      "end_date": "2026-09-13T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-09-02T16:01:22.769+00:00",
-      "updated_at": "2026-09-02T16:01:23.250483+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "f615b89d-ece4-4179-a090-6c1e9a14b212",
-      "title": "Massages",
-      "description": "[#4a90e2]",
-      "start_date": "2026-09-13T00:00:00+00:00",
-      "end_date": "2026-09-13T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-09-04T19:53:28.576+00:00",
-      "updated_at": "2026-09-16T23:41:38.210532+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "c8b3850d-fd19-4d06-bcf4-06c021c3836d",
-      "title": "Dog training",
-      "description": "[#4a90e2]",
-      "start_date": "2026-09-13T00:00:00+00:00",
-      "end_date": "2026-09-13T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-08-22T05:57:39.882+00:00",
-      "updated_at": "2026-09-16T23:35:39.710151+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "71c6706e-4dbe-4cbe-ac79-31972292d24e",
-      "title": "oven hole",
-      "description": "[#4a90e2]",
-      "start_date": "2026-09-13T00:00:00+00:00",
-      "end_date": "2026-09-13T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-08-20T05:48:45.74+00:00",
-      "updated_at": "2026-09-16T23:35:47.432589+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -2753,14 +2717,14 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "b9d2e4db-b1bb-499c-9ba9-0dbcab5160d0",
-      "title": "License condition",
+      "id": "2fe0fb8f-272d-4485-9097-84bee28aad3d",
+      "title": "Nose problem / ADHD?",
       "description": "[#4a90e2]",
       "start_date": "2026-09-13T00:00:00+00:00",
       "end_date": "2026-09-13T00:00:00+00:00",
       "all_day": false,
-      "created_at": "2026-09-05T20:55:14.729+00:00",
-      "updated_at": "2026-09-16T23:32:58.302451+00:00",
+      "created_at": "2026-09-04T19:53:18.238+00:00",
+      "updated_at": "2026-09-16T23:41:36.584349+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -2775,14 +2739,47 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "2fe0fb8f-272d-4485-9097-84bee28aad3d",
-      "title": "Nose problem / ADHD?",
+      "id": "f615b89d-ece4-4179-a090-6c1e9a14b212",
+      "title": "Massages",
       "description": "[#4a90e2]",
       "start_date": "2026-09-13T00:00:00+00:00",
       "end_date": "2026-09-13T00:00:00+00:00",
       "all_day": false,
-      "created_at": "2026-09-04T19:53:18.238+00:00",
-      "updated_at": "2026-09-16T23:41:36.584349+00:00",
+      "created_at": "2026-09-04T19:53:28.576+00:00",
+      "updated_at": "2026-09-16T23:41:38.210532+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "40fb91f2-6a8c-4c3e-a43c-5f47fe325595",
+      "title": "Verify LinkedIn",
+      "description": "[#4a90e2]",
+      "start_date": "2026-09-13T00:00:00+00:00",
+      "end_date": "2026-09-13T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-09-02T16:01:22.769+00:00",
+      "updated_at": "2026-09-02T16:01:23.250483+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "c8b3850d-fd19-4d06-bcf4-06c021c3836d",
+      "title": "Dog training",
+      "description": "[#4a90e2]",
+      "start_date": "2026-09-13T00:00:00+00:00",
+      "end_date": "2026-09-13T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-08-22T05:57:39.882+00:00",
+      "updated_at": "2026-09-16T23:35:39.710151+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "b9d2e4db-b1bb-499c-9ba9-0dbcab5160d0",
+      "title": "License condition",
+      "description": "[#4a90e2]",
+      "start_date": "2026-09-13T00:00:00+00:00",
+      "end_date": "2026-09-13T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-09-05T20:55:14.729+00:00",
+      "updated_at": "2026-09-16T23:32:58.302451+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -2797,58 +2794,14 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "628d1279-8313-4691-900c-238449b9366f",
-      "title": "ebgames",
+      "id": "71c6706e-4dbe-4cbe-ac79-31972292d24e",
+      "title": "oven hole",
       "description": "[#4a90e2]",
-      "start_date": "2026-09-17T00:00:00+00:00",
-      "end_date": "2026-09-17T00:00:00+00:00",
+      "start_date": "2026-09-13T00:00:00+00:00",
+      "end_date": "2026-09-13T00:00:00+00:00",
       "all_day": false,
-      "created_at": "2026-09-17T00:34:07.486+00:00",
-      "updated_at": "2026-09-17T00:34:08.331899+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "d9dcbae5-8927-4396-86cc-1a75c927829d",
-      "title": "CRA Taxes... (wait 3-4 mo )",
-      "description": "[#4a90e2]",
-      "start_date": "2026-09-17T00:00:00+00:00",
-      "end_date": "2026-09-17T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-08-17T20:15:04.533+00:00",
-      "updated_at": "2026-09-18T02:06:02.296861+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "f9add3d6-8397-4844-9853-9e21ec8b9494",
-      "title": "Caa refund",
-      "description": "[#4a90e2]",
-      "start_date": "2026-09-17T00:00:00+00:00",
-      "end_date": "2026-09-17T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-09-10T21:16:02.815+00:00",
-      "updated_at": "2026-09-10T21:16:04.835257+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "1ecf534a-d671-4050-a5e2-fe181eb5852d",
-      "title": "Lupo pills",
-      "description": "[#fa2bff]",
-      "start_date": "2026-09-17T00:00:00+00:00",
-      "end_date": "2026-09-17T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-08-21T05:20:27.848+00:00",
-      "updated_at": "2026-09-16T23:30:47.232943+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "33119ac8-e9be-4672-9fd2-1ec4ebde2e50",
-      "title": "Exchange money",
-      "description": "[#4a90e2]",
-      "start_date": "2026-09-17T00:00:00+00:00",
-      "end_date": "2026-09-17T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-09-17T00:41:52.563+00:00",
-      "updated_at": "2026-09-17T00:41:52.727411+00:00",
+      "created_at": "2026-08-20T05:48:45.74+00:00",
+      "updated_at": "2026-09-16T23:35:47.432589+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -2863,14 +2816,58 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "35df5518-55b0-4e04-bc8e-97f3efd49627",
-      "title": "appeler ramq - 514-864-3411 25$",
+      "id": "d9dcbae5-8927-4396-86cc-1a75c927829d",
+      "title": "CRA Taxes... (wait 3-4 mo )",
       "description": "[#4a90e2]",
-      "start_date": "2026-09-18T00:00:00+00:00",
-      "end_date": "2026-09-18T00:00:00+00:00",
+      "start_date": "2026-09-17T00:00:00+00:00",
+      "end_date": "2026-09-17T00:00:00+00:00",
       "all_day": false,
-      "created_at": "2026-09-02T18:43:23.917+00:00",
-      "updated_at": "2026-09-02T19:29:04.676494+00:00",
+      "created_at": "2026-08-17T20:15:04.533+00:00",
+      "updated_at": "2026-09-18T02:06:02.296861+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "1ecf534a-d671-4050-a5e2-fe181eb5852d",
+      "title": "Lupo pills",
+      "description": "[#fa2bff]",
+      "start_date": "2026-09-17T00:00:00+00:00",
+      "end_date": "2026-09-17T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-08-21T05:20:27.848+00:00",
+      "updated_at": "2026-09-16T23:30:47.232943+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "f9add3d6-8397-4844-9853-9e21ec8b9494",
+      "title": "Caa refund",
+      "description": "[#4a90e2]",
+      "start_date": "2026-09-17T00:00:00+00:00",
+      "end_date": "2026-09-17T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-09-10T21:16:02.815+00:00",
+      "updated_at": "2026-09-10T21:16:04.835257+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "33119ac8-e9be-4672-9fd2-1ec4ebde2e50",
+      "title": "Exchange money",
+      "description": "[#4a90e2]",
+      "start_date": "2026-09-17T00:00:00+00:00",
+      "end_date": "2026-09-17T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-09-17T00:41:52.563+00:00",
+      "updated_at": "2026-09-17T00:41:52.727411+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "628d1279-8313-4691-900c-238449b9366f",
+      "title": "ebgames",
+      "description": "[#4a90e2]",
+      "start_date": "2026-09-17T00:00:00+00:00",
+      "end_date": "2026-09-17T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-09-17T00:34:07.486+00:00",
+      "updated_at": "2026-09-17T00:34:08.331899+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -2885,6 +2882,17 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
+      "id": "35df5518-55b0-4e04-bc8e-97f3efd49627",
+      "title": "appeler ramq - 514-864-3411 25$",
+      "description": "[#4a90e2]",
+      "start_date": "2026-09-18T00:00:00+00:00",
+      "end_date": "2026-09-18T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-09-02T18:43:23.917+00:00",
+      "updated_at": "2026-09-02T19:29:04.676494+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
       "id": "17837adb-a410-4fd4-b47d-87a15c8e91ff",
       "title": "Dad ramq (before 4.30pm) 514 864-3411",
       "description": "[#4a90e2]",
@@ -2896,17 +2904,6 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "9e4f85cc-d1f8-4bad-9285-884b6a0c0da1",
-      "title": "1. still eligible for last 2 years?   2. new payment 2026 3. increase to permanent",
-      "description": "[#4a90e2]",
-      "start_date": "2026-09-19T00:00:00+00:00",
-      "end_date": "2026-09-19T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-09-04T19:39:17.515+00:00",
-      "updated_at": "2026-09-04T19:39:28.599187+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
       "id": "a8ff1d66-f079-454b-9bf7-72c67dc6a020",
       "title": "clean room",
       "description": "[#4a90e2]",
@@ -2915,6 +2912,17 @@
       "all_day": false,
       "created_at": "2026-07-15T05:55:55.958+00:00",
       "updated_at": "2026-09-16T23:35:29.00668+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "9e4f85cc-d1f8-4bad-9285-884b6a0c0da1",
+      "title": "1. still eligible for last 2 years?   2. new payment 2026 3. increase to permanent",
+      "description": "[#4a90e2]",
+      "start_date": "2026-09-19T00:00:00+00:00",
+      "end_date": "2026-09-19T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-09-04T19:39:17.515+00:00",
+      "updated_at": "2026-09-04T19:39:28.599187+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -2984,17 +2992,6 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "b773eb9d-e821-4670-b864-0b34c496e97c",
-      "title": "Pay 600$ QC Tax Monthly",
-      "description": "[#f3a012]",
-      "start_date": "2026-09-26T00:00:00+00:00",
-      "end_date": "2026-09-26T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-08-06T15:07:21.75+00:00",
-      "updated_at": "2026-08-28T18:16:06.040934+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
       "id": "a4e52c3b-704b-41be-9ed3-2a2c473e6732",
       "title": "pokehobby",
       "description": "[#4a90e2]",
@@ -3006,14 +3003,14 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "f223c882-40d6-4f68-9480-08b6bb00bcd1",
-      "title": "Aion2 / Oct 5 launch",
-      "description": "[#e2ce4b]",
-      "start_date": "2026-09-30T00:00:00+00:00",
-      "end_date": "2026-09-30T00:00:00+00:00",
+      "id": "b773eb9d-e821-4670-b864-0b34c496e97c",
+      "title": "Pay 600$ QC Tax Monthly",
+      "description": "[#f3a012]",
+      "start_date": "2026-09-26T00:00:00+00:00",
+      "end_date": "2026-09-26T00:00:00+00:00",
       "all_day": false,
-      "created_at": "2026-09-01T18:05:11.06+00:00",
-      "updated_at": "2026-09-01T18:05:10.880362+00:00",
+      "created_at": "2026-08-06T15:07:21.75+00:00",
+      "updated_at": "2026-08-28T18:16:06.040934+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -3025,6 +3022,17 @@
       "all_day": false,
       "created_at": "2026-04-07T17:14:48.823+00:00",
       "updated_at": "2026-04-07T17:14:48.860762+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "f223c882-40d6-4f68-9480-08b6bb00bcd1",
+      "title": "Aion2 / Oct 5 launch",
+      "description": "[#e2ce4b]",
+      "start_date": "2026-09-30T00:00:00+00:00",
+      "end_date": "2026-09-30T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-09-01T18:05:11.06+00:00",
+      "updated_at": "2026-09-01T18:05:10.880362+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -3149,17 +3157,6 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "470716be-c628-45fc-b685-5f4bf12c4e4c",
-      "title": "Nene bday",
-      "description": "[#4a90e2]",
-      "start_date": "2026-11-11T00:00:00+00:00",
-      "end_date": "2026-11-11T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-11-10T06:13:39.314+00:00",
-      "updated_at": "2026-11-10T06:13:40.317888+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
       "id": "3696a184-53c8-4887-8b23-11c5857981ea",
       "title": "haircut appt 7.15",
       "description": "[#4a90e2]",
@@ -3168,6 +3165,17 @@
       "all_day": false,
       "created_at": "2026-11-09T06:06:36.921+00:00",
       "updated_at": "2026-11-10T20:48:26.510281+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "470716be-c628-45fc-b685-5f4bf12c4e4c",
+      "title": "Nene bday",
+      "description": "[#4a90e2]",
+      "start_date": "2026-11-11T00:00:00+00:00",
+      "end_date": "2026-11-11T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-11-10T06:13:39.314+00:00",
+      "updated_at": "2026-11-10T06:13:40.317888+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -3215,17 +3223,6 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "49b1ef32-1a10-4b49-a47d-da0a2cdd8b03",
-      "title": "Call bell, costco, clean, raid, dishes",
-      "description": "[#4a90e2]",
-      "start_date": "2026-11-19T00:00:00+00:00",
-      "end_date": "2026-11-19T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-11-19T03:08:23.629+00:00",
-      "updated_at": "2026-11-19T16:39:35.070592+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
       "id": "91d1a257-97ff-4f08-90af-9779277399c2",
       "title": "OFF",
       "description": "[#5ee425]",
@@ -3234,6 +3231,17 @@
       "all_day": false,
       "created_at": "2026-10-20T14:40:37.742+00:00",
       "updated_at": "2026-10-20T14:40:39.173125+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "49b1ef32-1a10-4b49-a47d-da0a2cdd8b03",
+      "title": "Call bell, costco, clean, raid, dishes",
+      "description": "[#4a90e2]",
+      "start_date": "2026-11-19T00:00:00+00:00",
+      "end_date": "2026-11-19T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-11-19T03:08:23.629+00:00",
+      "updated_at": "2026-11-19T16:39:35.070592+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -3270,116 +3278,6 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "63729f25-a859-4dd6-9533-8d69c9958781",
-      "title": "Clean poops",
-      "description": "[#4a90e2]",
-      "start_date": "2026-12-06T00:00:00+00:00",
-      "end_date": "2026-12-06T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-11-30T09:51:21.794+00:00",
-      "updated_at": "2026-12-07T22:58:03.143814+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "975141c5-ee33-4ec5-86df-77716966b238",
-      "title": "Nexus",
-      "description": "[#4a90e2]",
-      "start_date": "2026-12-06T00:00:00+00:00",
-      "end_date": "2026-12-06T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-11-09T23:22:13.444+00:00",
-      "updated_at": "2026-12-07T22:58:02.032077+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "efaa98d2-b186-490e-b7d4-e9c3f65cd038",
-      "title": "1888-277-8726 desjardsin insurance call roof",
-      "description": "[#4a90e2]",
-      "start_date": "2026-12-06T00:00:00+00:00",
-      "end_date": "2026-12-06T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-10-14T18:20:48.303+00:00",
-      "updated_at": "2026-12-07T22:58:06.8962+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "34a6a539-9e38-4162-9c13-f3fbf9c80e57",
-      "title": "15 days done (contact desjardins)",
-      "description": "[#4a90e2]",
-      "start_date": "2026-12-06T00:00:00+00:00",
-      "end_date": "2026-12-06T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-11-02T17:48:57.817+00:00",
-      "updated_at": "2026-12-07T22:58:08.090449+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "570098f5-beda-44a2-b78c-54f30f532532",
-      "title": "Bills, fence, tires, house cleanup, work",
-      "description": "[#4a90e2]",
-      "start_date": "2026-12-06T00:00:00+00:00",
-      "end_date": "2026-12-06T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-12-05T22:46:00.021+00:00",
-      "updated_at": "2026-12-05T22:46:00.213337+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "f3513f7a-805c-4818-98c3-47825be23bee",
-      "title": "Roof",
-      "description": "[#4a90e2]",
-      "start_date": "2026-12-08T00:00:00+00:00",
-      "end_date": "2026-12-08T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-12-07T22:19:10.718+00:00",
-      "updated_at": "2026-12-07T22:19:10.890786+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "0ced2d9c-e354-43dc-907a-9db6f30ecafe",
-      "title": "Pay electrician",
-      "description": "[#4a90e2]",
-      "start_date": "2026-12-08T00:00:00+00:00",
-      "end_date": "2026-12-08T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-12-05T22:46:29.412+00:00",
-      "updated_at": "2026-12-07T22:18:55.733889+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "a6c13380-3062-4b03-86ab-5fa3ed3942fe",
-      "title": "Buy dryer",
-      "description": "[#4a90e2]",
-      "start_date": "2026-12-08T00:00:00+00:00",
-      "end_date": "2026-12-08T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-12-07T22:58:44.374+00:00",
-      "updated_at": "2026-12-07T22:58:44.567497+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "a7d65d96-3181-45e0-bced-79bbfcc478b7",
-      "title": "Check HVAC vent",
-      "description": "[#4a90e2]",
-      "start_date": "2026-12-08T00:00:00+00:00",
-      "end_date": "2026-12-08T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-12-07T22:58:55.836+00:00",
-      "updated_at": "2026-12-07T22:58:55.926167+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
-      "id": "e276bcc6-bfd5-4e40-a4f2-e522c880ab0b",
-      "title": "Bmw keys",
-      "description": "[#4a90e2]",
-      "start_date": "2026-12-08T00:00:00+00:00",
-      "end_date": "2026-12-08T00:00:00+00:00",
-      "all_day": false,
-      "created_at": "2026-11-30T09:37:19.931+00:00",
-      "updated_at": "2026-12-07T22:19:06.806298+00:00",
-      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
-    },
-    {
       "id": "9d4613fc-50f1-4927-bb58-29a78b3ac41f",
       "title": "Lupo 7:20pm vet",
       "description": "[#aae704]",
@@ -3391,14 +3289,124 @@
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
-      "id": "0b8d017e-95a8-47a3-b137-d1bda86cce6a",
-      "title": "Garbages (Recurring)",
-      "description": "[#6f411b]",
-      "start_date": "2026-12-14T00:00:00+00:00",
-      "end_date": "2026-12-14T00:00:00+00:00",
+      "id": "0ced2d9c-e354-43dc-907a-9db6f30ecafe",
+      "title": "Pay electrician",
+      "description": "[#4a90e2]",
+      "start_date": "2026-12-12T00:00:00+00:00",
+      "end_date": "2026-12-12T00:00:00+00:00",
       "all_day": false,
-      "created_at": "2026-03-16T19:36:11.965+00:00",
-      "updated_at": "2026-12-07T22:18:58.642914+00:00",
+      "created_at": "2026-12-05T22:46:29.412+00:00",
+      "updated_at": "2026-12-13T01:17:13.620214+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "efaa98d2-b186-490e-b7d4-e9c3f65cd038",
+      "title": "1888-277-8726 desjardsin insurance call roof",
+      "description": "[#4a90e2]",
+      "start_date": "2026-12-13T00:00:00+00:00",
+      "end_date": "2026-12-13T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-10-14T18:20:48.303+00:00",
+      "updated_at": "2026-12-13T01:17:31.733067+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "570098f5-beda-44a2-b78c-54f30f532532",
+      "title": "Bills",
+      "description": "[#4a90e2]",
+      "start_date": "2026-12-13T00:00:00+00:00",
+      "end_date": "2026-12-13T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-12-05T22:46:00.021+00:00",
+      "updated_at": "2026-12-13T01:17:45.430654+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "63729f25-a859-4dd6-9533-8d69c9958781",
+      "title": "Clean poops",
+      "description": "[#4a90e2]",
+      "start_date": "2026-12-13T00:00:00+00:00",
+      "end_date": "2026-12-13T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-11-30T09:51:21.794+00:00",
+      "updated_at": "2026-12-13T01:17:47.528678+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "975141c5-ee33-4ec5-86df-77716966b238",
+      "title": "Nexus",
+      "description": "[#4a90e2]",
+      "start_date": "2026-12-13T00:00:00+00:00",
+      "end_date": "2026-12-13T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-11-09T23:22:13.444+00:00",
+      "updated_at": "2026-12-13T01:17:49.121261+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "34a6a539-9e38-4162-9c13-f3fbf9c80e57",
+      "title": "15 days done (contact desjardins)",
+      "description": "[#4a90e2]",
+      "start_date": "2026-12-13T00:00:00+00:00",
+      "end_date": "2026-12-13T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-11-02T17:48:57.817+00:00",
+      "updated_at": "2026-12-13T01:17:30.128982+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "8cd72c1c-83e0-4d09-965c-54e66289530c",
+      "title": "loto",
+      "description": "[#4a90e2]",
+      "start_date": "2026-12-15T00:00:00+00:00",
+      "end_date": "2026-12-15T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-12-13T01:28:05.144+00:00",
+      "updated_at": "2026-12-13T01:28:05.067896+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "5135576d-1b67-4f69-b15e-309e5799961f",
+      "title": "dryer delivery",
+      "description": "[#4a90e2]",
+      "start_date": "2026-12-15T00:00:00+00:00",
+      "end_date": "2026-12-15T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-12-13T01:17:06.532+00:00",
+      "updated_at": "2026-12-13T01:17:05.723323+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "f3513f7a-805c-4818-98c3-47825be23bee",
+      "title": "Roof",
+      "description": "[#4a90e2]",
+      "start_date": "2026-12-16T00:00:00+00:00",
+      "end_date": "2026-12-16T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-12-07T22:19:10.718+00:00",
+      "updated_at": "2026-12-13T01:17:28.529111+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "e276bcc6-bfd5-4e40-a4f2-e522c880ab0b",
+      "title": "Bmw keys",
+      "description": "[#4a90e2]",
+      "start_date": "2026-12-16T00:00:00+00:00",
+      "end_date": "2026-12-16T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-11-30T09:37:19.931+00:00",
+      "updated_at": "2026-12-13T01:17:20.090999+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "cdb71d49-6b11-4288-91c5-11a3f8f22ee5",
+      "title": "7-12 dryer duct",
+      "description": "[#4a90e2]",
+      "start_date": "2026-12-18T00:00:00+00:00",
+      "end_date": "2026-12-18T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-12-09T18:48:20.284+00:00",
+      "updated_at": "2026-12-09T18:48:21.206151+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
@@ -3421,6 +3429,17 @@
       "all_day": false,
       "created_at": "2026-04-04T18:30:22.197+00:00",
       "updated_at": "2026-12-08T16:27:11.820447+00:00",
+      "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
+    },
+    {
+      "id": "0b8d017e-95a8-47a3-b137-d1bda86cce6a",
+      "title": "Garbages (Recurring)",
+      "description": "[#6f411b]",
+      "start_date": "2026-12-28T00:00:00+00:00",
+      "end_date": "2026-12-28T00:00:00+00:00",
+      "all_day": false,
+      "created_at": "2026-03-16T19:36:11.965+00:00",
+      "updated_at": "2026-12-17T20:50:56.872174+00:00",
       "user_id": "49e13703-4f33-41a5-bbb7-43b512acb313"
     },
     {
